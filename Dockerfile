@@ -1,0 +1,2 @@
+FROM example.invalid/auditrunner-static-fixture@sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+USER root
